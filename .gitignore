@@ -1,0 +1,22 @@
+# Configuración local y material de firma
+local.properties
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p12
+*.mobileprovision
+key.properties
+
+# Artefactos regenerables
+.DS_Store
+Thumbs.db
+.gradle/
+**/build/
+.dart_tool/
+DerivedData/
+node_modules/
+*.apk
+*.aab
+*.ipa
