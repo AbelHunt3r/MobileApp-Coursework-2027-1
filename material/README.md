@@ -1,19 +1,26 @@
 # Course materials · DAMN 2027-1
 
-[![Español](../.github/assets/espanol.svg)](README.es.md) · [Repository home](../README.md)
+[![Español](../.github/assets/espanol.svg)](README.es.md) · [Home](../README.md) · [Course context](../README/README.md)
 
 **Course directed by [M. en C. Gabriel Hurtado Avilés](https://github.com/gabrielhuav)** · IPN · ESCOM
 
-The teaching material is kept separate from the student portfolio. This index will link to the published course files as they become available. No course downloads have been uploaded here yet.
+Download the ZIP for the unit you need. Each package contains the **instructor-credited PowerPoint files** and their matching PDFs, with an index inside the ZIP.
 
-| Unit | Presentations prepared in the final Windows collection |
-|---|---:|
-| I | 9 |
-| II | 8 |
-| III | 6 |
-| IV | 5 |
-| V | 6 |
+| Unit | Topics | PowerPoint/PDF pairs | Download |
+|---|---|---:|---|
+| I | Mobile fundamentals, Android ecosystem, tooling and integrative projects. | 9 | [ZIP](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/releases/download/material-2027-1/DAMN_2027-1_Unidad_01.zip) |
+| II | Kotlin, application architecture and interfaces with Android, KMP and Flutter. | 8 | [ZIP](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/releases/download/material-2027-1/DAMN_2027-1_Unidad_02.zip) |
+| III | Permissions, preferences, files, databases and content providers. | 6 | [ZIP](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/releases/download/material-2027-1/DAMN_2027-1_Unidad_03.zip) |
+| IV | Sensors, connectivity, REST, cloud, notifications and agile project work. | 5 | [ZIP](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/releases/download/material-2027-1/DAMN_2027-1_Unidad_04.zip) |
+| V | Google Play, augmented and virtual reality, QR, APIs, wearables and maintenance. | 6 | [ZIP](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/releases/download/material-2027-1/DAMN_2027-1_Unidad_05.zip) |
 
-The intended teaching edition uses the instructor-credited PowerPoint files and their matching PDFs. A separate section will link to the practice briefs and class activities. The App Store tutorial for Activity 5 will be added after its real screenshots are documented on the Mac.
+## Practice and activity briefs
 
-Keep project submissions under [proyectos](../proyectos/). See [Activity 6](../ACTIVITY_06.md) for instructions on submitting through a fork.
+- [Download current practice and activity briefs](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/releases/download/material-2027-1/DAMN_2027-1_Practicas_y_Actividades.zip). Includes PDFs for Practices 1–10 and Activity 5. Activity 4 is documented in Practice 8.
+- [Activity 6 — Final project submission by fork](../ACTIVITY_06.md) is available in this repository. The practices ZIP contains the Spanish Markdown copy.
+- Activity 5 is separate from Practice 10. Its App Store walkthrough will be added once it has been documented on the Mac.
+- Consult Classroom for due dates and submission links.
+
+[View the GitHub release](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/releases/tag/material-2027-1) · [SHA-256 checksums](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/releases/download/material-2027-1/SHA256SUMS.txt)
+
+The ZIPs are release assets rather than files in the Git history. Student submissions belong in [proyectos](../proyectos/) and are reviewed through pull requests.

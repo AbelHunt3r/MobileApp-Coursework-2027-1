@@ -8,7 +8,7 @@
 
 Course materials and student portfolio for **Native Mobile Application Development (DAMN)**, semester **2027-1**.
 
-[Course materials · Units I–V](material/README.md) is the index for instructor materials. The student project portfolio and submissions remain separate.
+[Download course materials · Units I–V](material/README.md) or read the [course context](README/README.md). The student project portfolio and submissions remain separate.
 
 [Activity 6 — Final project submission by fork](ACTIVITY_06.md) is for group **7CV4**. It is separate from Activity 5 (App Store) and Practice 10.
 
