@@ -1,5 +1,7 @@
 # Actividad 6. Entrega final de proyectos por fork
 
+[![English](.github/assets/english.svg)](ACTIVITY_06.md)
+
 **DAMN · 2027-1 · Grupo 7CV4**
 
 Reúne los proyectos que desarrollaste durante el semestre en un **fork propio** del [repositorio base](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1). El objetivo es que otra persona pueda localizar, compilar y probar tu trabajo, y distinguir qué aportaste tú.
