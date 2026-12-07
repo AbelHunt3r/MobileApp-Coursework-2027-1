@@ -1,8 +1,14 @@
 # MobileApp-Coursework-2027-1
 
+<a href="https://github.com/gabrielhuav"><img src="https://avatars.githubusercontent.com/u/71236850?v=4&amp;s=160" width="84" height="84" alt="Foto de perfil de GitHub de Gabriel Hurtado Avilés"></a>
+
+**Curso dirigido por [M. en C. Gabriel Hurtado Avilés](https://github.com/gabrielhuav)** · IPN · ESCOM
+
 [![English](.github/assets/english.svg)](README.md)
 
-Portafolio de **Desarrollo de Aplicaciones Móviles Nativas (DAMN)** del IPN · ESCOM, semestre **2027-1**.
+Material del curso y portafolio de **Desarrollo de Aplicaciones Móviles Nativas (DAMN)**, semestre **2027-1**.
+
+[Material del curso · Unidades I–V](material/README.es.md) es el índice de material docente. El portafolio y las entregas de estudiantes se mantienen separados.
 
 La [Actividad 6. Entrega final de proyectos por fork](ACTIVIDAD_06.md) corresponde al grupo **7CV4**. Es independiente de la Actividad 5 de App Store y de la Práctica 10.
 

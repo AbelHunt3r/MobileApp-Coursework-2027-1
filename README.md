@@ -1,8 +1,14 @@
 # MobileApp-Coursework-2027-1
 
+<a href="https://github.com/gabrielhuav"><img src="https://avatars.githubusercontent.com/u/71236850?v=4&amp;s=160" width="84" height="84" alt="GitHub profile photo of Gabriel Hurtado Avilés"></a>
+
+**Course directed by [M. en C. Gabriel Hurtado Avilés](https://github.com/gabrielhuav)** · IPN · ESCOM
+
 [![Español](.github/assets/espanol.svg)](README.es.md)
 
-Student portfolio for **Native Mobile Application Development (DAMN)** at IPN · ESCOM, semester **2027-1**.
+Course materials and student portfolio for **Native Mobile Application Development (DAMN)**, semester **2027-1**.
+
+[Course materials · Units I–V](material/README.md) is the index for instructor materials. The student project portfolio and submissions remain separate.
 
 [Activity 6 — Final project submission by fork](ACTIVITY_06.md) is for group **7CV4**. It is separate from Activity 5 (App Store) and Practice 10.
 
