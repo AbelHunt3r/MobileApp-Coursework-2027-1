@@ -18,7 +18,7 @@ Download the ZIP for the unit you need. Each package contains the **instructor-c
 
 - [Download current practice and activity briefs](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/releases/download/material-2027-1/DAMN_2027-1_Practicas_y_Actividades.zip). Includes PDFs for Practices 1–10 and Activity 5. Activity 4 is documented in Practice 8.
 - [Activity 6 — Final project submission by fork](../ACTIVITY_06.md) is available in this repository. The practices ZIP contains the Spanish Markdown copy.
-- Activity 5 is separate from Practice 10. Its App Store walkthrough will be added once it has been documented on the Mac.
+- Activity 5 is separate from Practice 10. See the [Mac documentation prompt (Spanish)](../README/ACTIVIDAD_05_MAC_APP_STORE.md). The walkthrough will be available as a separate release once the evidence has been verified.
 - Consult Classroom for due dates and submission links.
 
 [View the GitHub release](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/releases/tag/material-2027-1) · [SHA-256 checksums](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/releases/download/material-2027-1/SHA256SUMS.txt)

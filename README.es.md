@@ -10,6 +10,8 @@ Material del curso y portafolio de **Desarrollo de Aplicaciones Móviles Nativas
 
 [Descarga el material del curso · Unidades I–V](material/README.es.md) o consulta el [contexto del curso](README/README.es.md). El portafolio y las entregas de estudiantes se mantienen separados.
 
+[Actividad 5 · Prompt para documentar la publicación en Mac](README/ACTIVIDAD_05_MAC_APP_STORE.md).
+
 La [Actividad 6. Entrega final de proyectos por fork](ACTIVIDAD_06.md) corresponde al grupo **7CV4**. Es independiente de la Actividad 5 de App Store y de la Práctica 10.
 
 ## Entrega por fork

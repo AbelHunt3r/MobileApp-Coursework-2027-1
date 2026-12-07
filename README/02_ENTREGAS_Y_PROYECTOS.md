@@ -7,7 +7,7 @@
 - **Práctica 8.** La entrega completa de la Actividad 4 acredita la práctica sin repetirla. La nueva ronda contempla cinco aplicaciones más para pruebas cerradas. Los enlaces y plazos se comunican en Classroom.
 - **Práctica 9.** Una app individual para vestible, una app móvil complementaria y una integración de equipo. Se puede usar emulador y se distingue lo simulado de lo probado en hardware.
 - **Práctica 10.** Realidad aumentada, QR y una segunda plataforma, Android TV o Automotive. No se mezcla con la Actividad 5.
-- **Actividad 5.** El docente realizó la publicación en App Store. El alumnado apoya con el paso asignado y documenta la evidencia. No opera la cuenta ni publica. El tutorial con las capturas reales de la Mac se añadirá por separado.
+- **Actividad 5.** El docente realizó la publicación en App Store. El alumnado apoya con el paso asignado y documenta la evidencia. No opera la cuenta ni publica. El [prompt para la Mac](ACTIVIDAD_05_MAC_APP_STORE.md) documenta las capturas reales. El tutorial se publicará en un release separado.
 - **[Actividad 6](../ACTIVIDAD_06.md).** Entrega final en un fork personal. Las carpetas se separan por usuario de GitHub y por proyecto. Se entrega en Classroom la liga del PR, con título y descripción en inglés. Esta actividad es independiente de App Store y de la Práctica 10.
 
 ## Trabajo durante el semestre

@@ -18,7 +18,7 @@ Descarga el ZIP de la unidad que necesites. Cada paquete incluye **solo la edici
 
 - [Descargar prácticas y actividades vigentes](<https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/releases/download/material-2027-1/DAMN_2027-1_Practicas_y_Actividades.zip>). Incluye los PDF de las prácticas 1 a 10 y de la Actividad 5. La Actividad 4 se explica en la Práctica 8.
 - La [Actividad 6. Entrega final por fork](../ACTIVIDAD_06.md) tiene su consigna en GitHub y una copia Markdown en el ZIP de prácticas.
-- La Actividad 5 es independiente de la Práctica 10. Su tutorial de App Store se incorporará cuando se documente en la Mac.
+- La Actividad 5 es independiente de la Práctica 10. Consulta el [prompt para documentar en Mac](../README/ACTIVIDAD_05_MAC_APP_STORE.md). El tutorial se publicará como un release separado después de verificar las evidencias.
 - Las fechas y las ligas de entrega se consultan en Classroom.
 
 [Ver la publicación de GitHub](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/releases/tag/material-2027-1) · [Verificar descargas con SHA-256](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/releases/download/material-2027-1/SHA256SUMS.txt)
