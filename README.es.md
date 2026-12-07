@@ -29,17 +29,8 @@ Las fichas aceptadas están en [proyectos](proyectos/). Las carpetas por cuenta 
 
 | Curso o recurso | Repositorios públicos |
 |---|---|
-| Desarrollo de Aplicaciones Móviles Nativas (IPN · ESCOM) | [Portafolio 2026-1](https://github.com/gabrielhuav/MobileApp-Coursework-2026-1) y [ejemplo didáctico de la Unidad 4](https://github.com/gabrielhuav/damn-unidad4-ejemplo-agil) |
+| Desarrollo de Aplicaciones Móviles Nativas (IPN · ESCOM) | [Portafolio 2026-1](https://github.com/gabrielhuav/MobileApp-Coursework-2026-1) |
 | Bases de Datos (IPN · ESCOM) | [2026-1](https://github.com/gabrielhuav/DB-Coursework-2026-1), [2026-2](https://github.com/gabrielhuav/DB-Coursework-2026-2) y [2027-1](https://github.com/gabrielhuav/DB-Coursework-2027-1) |
 | Teoría Computacional (IPN · ESCOM) | [Portafolio 2027-1](https://github.com/gabrielhuav/TC-Coursework-2027-1-) |
-| Administración de Proyectos de Software · 1151055 (UAM Azcapotzalco) | [Material del trimestre 26-O](https://github.com/gabrielhuav/AdministracionProyectosSoftwareUAMAzc) |
-| Métodos Numéricos · 1151039 (UAM Azcapotzalco) | [Material del trimestre 26-O](https://github.com/gabrielhuav/MetodosNumericosUAMAzc26O) |
-| Índice de repositorios de estudiantes UAM | [2021 · grupos 1–4](https://github.com/gabrielhuav/listas-2021UAM), fork del índice original |
-
-### Material didáctico complementario
-
-- **Diplomado de Internet de las Cosas:** [proyecto Capstone](https://github.com/gabrielhuav/ProyectoCapstone), [ejemplos de C/C++](https://github.com/gabrielhuav/programacionBasicaC), [administrador de paquetes Node.js](https://github.com/gabrielhuav/Administrador-Paquetes-NPM) [ejercicios con Node-RED](https://github.com/gabrielhuav/flow003-temperatura-grupal-01), [ejercicio de sensor ESP32-CAM](https://github.com/gabrielhuav/UltrasonicSensor-ESP32CAM) y [ejemplo de flash para ESP32-CAM (fork)](https://github.com/gabrielhuav/ESP32CAM-Flash).
-- **Ejemplos de desarrollo móvil:** [tutorial inicial de KMP](https://github.com/gabrielhuav/HolaMundoKMP), [Flutter](https://github.com/gabrielhuav/Flutter-Projects), [Jetpack Compose](https://github.com/gabrielhuav/JetPackComposeExample), [fragmentos y actividades Android](https://github.com/gabrielhuav/AndroidFragmentActivityExample), [formatos de archivos Android](https://github.com/gabrielhuav/Android-File-Formats), [tutorial de Firebase](https://github.com/gabrielhuav/Firebase-Tutorial) [Wear OS](https://github.com/gabrielhuav/WearOSTutorial), [mapas en Kotlin](https://github.com/gabrielhuav/Kotlin-Maps-Example) y [login REST con Flask y Compose](https://github.com/gabrielhuav/Flask-Compose-Login-API).
-- **Laboratorio de Bases de Datos:** [contenedor Neo4j](https://github.com/gabrielhuav/NEOJ4-Contenedor).
 
 Estos enlaces son referencias. En la Actividad 6 entregas **tus proyectos de DAMN 2027-1**.

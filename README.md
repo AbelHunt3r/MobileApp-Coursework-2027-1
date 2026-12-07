@@ -29,17 +29,8 @@ Accepted entries are in [proyectos](proyectos/). The folder layout keeps submiss
 
 | Course or resource | Public repositories |
 |---|---|
-| Native Mobile Application Development (IPN · ESCOM) | [2026-1 portfolio](https://github.com/gabrielhuav/MobileApp-Coursework-2026-1) and [DAMN Unit 4 teaching example](https://github.com/gabrielhuav/damn-unidad4-ejemplo-agil) |
+| Native Mobile Application Development (IPN · ESCOM) | [2026-1 portfolio](https://github.com/gabrielhuav/MobileApp-Coursework-2026-1) |
 | Databases (IPN · ESCOM) | [2026-1](https://github.com/gabrielhuav/DB-Coursework-2026-1), [2026-2](https://github.com/gabrielhuav/DB-Coursework-2026-2), and [2027-1](https://github.com/gabrielhuav/DB-Coursework-2027-1) |
 | Computational Theory (IPN · ESCOM) | [2027-1 portfolio](https://github.com/gabrielhuav/TC-Coursework-2027-1-) |
-| Software Project Management · 1151055 (UAM Azcapotzalco) | [26-O course materials](https://github.com/gabrielhuav/AdministracionProyectosSoftwareUAMAzc) |
-| Numerical Methods · 1151039 (UAM Azcapotzalco) | [26-O course materials](https://github.com/gabrielhuav/MetodosNumericosUAMAzc26O) |
-| UAM student repository index | [2021 · groups 1–4](https://github.com/gabrielhuav/listas-2021UAM), a fork of the original index |
-
-### Additional educational materials
-
-- **Internet of Things diploma:** [Capstone project](https://github.com/gabrielhuav/ProyectoCapstone), [C/C++ examples](https://github.com/gabrielhuav/programacionBasicaC), [Node.js package manager](https://github.com/gabrielhuav/Administrador-Paquetes-NPM) [Node-RED exercises](https://github.com/gabrielhuav/flow003-temperatura-grupal-01), [ESP32-CAM sensor exercise](https://github.com/gabrielhuav/UltrasonicSensor-ESP32CAM) and [ESP32-CAM flash example (fork)](https://github.com/gabrielhuav/ESP32CAM-Flash).
-- **Mobile development examples:** [KMP starter tutorial](https://github.com/gabrielhuav/HolaMundoKMP), [Flutter projects](https://github.com/gabrielhuav/Flutter-Projects), [Jetpack Compose](https://github.com/gabrielhuav/JetPackComposeExample), [Android fragments and activities](https://github.com/gabrielhuav/AndroidFragmentActivityExample), [Android file formats](https://github.com/gabrielhuav/Android-File-Formats), [Firebase tutorial](https://github.com/gabrielhuav/Firebase-Tutorial) [Wear OS](https://github.com/gabrielhuav/WearOSTutorial), [Kotlin maps](https://github.com/gabrielhuav/Kotlin-Maps-Example) and [Flask/Compose REST login](https://github.com/gabrielhuav/Flask-Compose-Login-API).
-- **Database lab:** [Neo4j container](https://github.com/gabrielhuav/NEOJ4-Contenedor).
 
 These links are references. Activity 6 is for **your DAMN 2027-1 projects**.
