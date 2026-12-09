@@ -2,6 +2,7 @@
 
 **Autor:** Gerardo Rendón Bibiano ([@Gera120312](https://github.com/Gera120312)) · proyecto individual
 **Tecnología:** Flutter 3.47.2 (Dart 3.13.2) + Flame
+**Video narrado de evidencia:** [Juego de Torre Pixel](https://youtu.be/3xWv-lUZhpg)
 **Origen:** [Gera120312/AplicacionesMoviles_ESCOM/TorrePixel](https://github.com/Gera120312/AplicacionesMoviles_ESCOM/tree/main/TorrePixel), commit [`c255568`](https://github.com/Gera120312/AplicacionesMoviles_ESCOM/commit/c255568)
 
 ## Español
@@ -93,6 +94,20 @@ Usé asistentes de IA para apoyar la escritura del código y la documentación. 
 **AI use.** AI assistants helped with code and documentation. I defined the mechanics, tested on my phone and reviewed the result.
 
 ## Evidencias / Evidence
+
+### Video narrado
+
+[Juego de Torre Pixel](https://youtu.be/3xWv-lUZhpg) (2:34), grabado en el celular Android con la versión release.
+
+| Momento | Qué se puede comprobar |
+|---|---|
+| [0:25](https://youtu.be/3xWv-lUZhpg?t=25) | Menú con récord y monedas, y tienda de aspectos |
+| [0:48](https://youtu.be/3xWv-lUZhpg?t=48) | Inicio de partida y control con el acelerómetro |
+| [1:12](https://youtu.be/3xWv-lUZhpg?t=72) | Tipos de plataforma |
+| [1:27](https://youtu.be/3xWv-lUZhpg?t=87) | Dificultad creciente, cambio de cielo y murciélagos |
+| [2:12](https://youtu.be/3xWv-lUZhpg?t=132) | Fin de juego y nuevo récord |
+
+### Capturas
 
 Capturas tomadas en el celular Android real con la versión release.
 

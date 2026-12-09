@@ -4,7 +4,7 @@
 **Mi fork:** [Gera120312/Freedom-Knight](https://github.com/Gera120312/Freedom-Knight)
 **Aportación:** individual (Gerardo Rendón Bibiano, [@Gera120312](https://github.com/Gera120312))
 
-**Video de evidencia:** [Modo Historia en YouTube](https://youtu.be/jAARZctLcfU) — [Capítulo 1](https://youtu.be/jAARZctLcfU?t=15) · [Capítulo 2](https://youtu.be/jAARZctLcfU?t=233) · [Capítulo 3](https://youtu.be/jAARZctLcfU?t=464)
+**Video narrado de evidencia:** [Aportaciones al juego de Freedom Knight](https://youtu.be/pWk3d_x1iHk), versión descargada de Google Play. Ver los capítulos del video en la sección [Evidencias](#evidencias--evidence).
 
 ## Español
 
@@ -31,7 +31,7 @@ Los commits del PR #6 se pueden consultar en la [pestaña de commits del PR #2](
 ### Tecnología y plataformas
 
 - **Implementado en:** Godot 4.6.3, GDScript y un shader `canvas_item` para la lava.
-- **Probado en:** Godot en escritorio con Windows 11 y APK debug instalado en un celular Android físico (OPPO CPH2791, Android 16).
+- **Probado en:** Godot en escritorio con Windows 11, APK debug en un celular Android físico (OPPO CPH2791, Android 16) y la versión publicada en Google Play, que es la que aparece en el video narrado.
 - No se probó en iOS.
 
 ### Cómo compilar y ejecutar
@@ -78,7 +78,20 @@ Usé asistentes de IA para generar y revisar código, preparar la documentación
 
 ## Evidencias / Evidence
 
-Video completo del Modo Historia: <https://youtu.be/jAARZctLcfU>
+### Video narrado
+
+[Aportaciones al juego de Freedom Knight](https://youtu.be/pWk3d_x1iHk) (12:13). Muestra la versión de Google Play y explica cada aportación con mi voz.
+
+| Momento | Qué se puede comprobar |
+|---|---|
+| [0:41](https://youtu.be/pWk3d_x1iHk?t=41) | Menú del Modo Historia y cinemática con el botón *Saltar* |
+| [1:05](https://youtu.be/pWk3d_x1iHk?t=65) | Capítulo 1: aliado Aldric y hordas de duendes |
+| [2:10](https://youtu.be/pWk3d_x1iHk?t=130) | Tienda de Tomás: oro y pociones |
+| [4:20](https://youtu.be/pWk3d_x1iHk?t=260) | Capítulo 2: Las Tierras Oscuras |
+| [7:30](https://youtu.be/pWk3d_x1iHk?t=450) | Guardián de las Sombras e inventario (PR #6) |
+| [8:10](https://youtu.be/pWk3d_x1iHk?t=490) | Capítulo 3: mapa de fuego con lava por shader |
+| [11:29](https://youtu.be/pWk3d_x1iHk?t=689) | Jefe final: dragón Ascuarión y refuerzos |
+| [12:07](https://youtu.be/pWk3d_x1iHk?t=727) | Capítulo completado |
 
 ### Modo Historia (PR #10)
 
