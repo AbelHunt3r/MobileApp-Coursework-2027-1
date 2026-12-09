@@ -23,7 +23,47 @@ La [Actividad 6. Entrega final de proyectos por fork](ACTIVIDAD_06.md) correspon
 
 ## Catálogo del semestre
 
-Las fichas aceptadas están en [proyectos](proyectos/). Las carpetas por cuenta de GitHub mantienen separadas las entregas.
+**3 portafolios · 6 proyectos.** Despliega una entrega para ver sus proyectos. La ficha completa de cada uno está en [proyectos](proyectos/), en una carpeta por cuenta de GitHub.
+
+<details>
+<summary><b>Chieloni</b> · Freedom Knight · Ritmo Descontrolado</summary>
+<br>
+
+| Proyecto | Qué se entrega | Ficha |
+|---|---|---|
+| Freedom Knight | Prototipo del modo historia en Godot 4 · [PR #11](https://github.com/gabrielhuav/Freedom-Knight/pull/11) | [Ver](proyectos/Chieloni/FreedomKnight/README.md) |
+| Ritmo Descontrolado | Juego musical 2D original en Godot 4; el código fuente aún no está publicado | [Ver](proyectos/Chieloni/RitmoDescontrolado/README.md) |
+
+<a href="https://youtu.be/Wf9zA7XW_Wg"><img src="https://i.ytimg.com/vi/Wf9zA7XW_Wg/mqdefault.jpg" width="200" loading="lazy" alt="Video de Freedom Knight"></a>
+<a href="https://youtu.be/FkVBnXNqU3s"><img src="https://i.ytimg.com/vi/FkVBnXNqU3s/mqdefault.jpg" width="200" loading="lazy" alt="Video de Ritmo Descontrolado"></a>
+
+</details>
+
+<details>
+<summary><b>Gera120312</b> · Freedom Knight · POW · Torre Pixel</summary>
+<br>
+
+| Proyecto | Qué se entrega | Ficha |
+|---|---|---|
+| Freedom Knight | Modo historia, jefe Guardián de las Sombras e inventario (Godot 4.6.3) · [PR #6](https://github.com/gabrielhuav/Freedom-Knight/pull/6) · [PR #10](https://github.com/gabrielhuav/Freedom-Knight/pull/10) | [Ver](proyectos/Gera120312/freedom-knight/README.md) |
+| Politécnico Open World | Corrección del aviso de ataque en el HUD (Android/KMP) · [PR #161](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/161) | [Ver](proyectos/Gera120312/politecnico-open-world/README.md) |
+| Torre Pixel | Juego individual en Flutter y Flame, con código fuente | [Ver](proyectos/Gera120312/torre-pixel/README.md) |
+
+<img src="proyectos/Gera120312/freedom-knight/docs/img/historia_08_guardian_sombras.jpg" width="200" loading="lazy" alt="Freedom Knight: Guardián de las Sombras">
+<img src="proyectos/Gera120312/politecnico-open-world/docs/img/03_despues_espanol.jpg" width="200" loading="lazy" alt="POW: aviso del HUD corregido">
+<img src="proyectos/Gera120312/torre-pixel/docs/img/01_menu.jpg" width="200" loading="lazy" alt="Torre Pixel: menú principal">
+
+</details>
+
+<details>
+<summary><b>JulioCesarCaballero</b> · EduTycoon</summary>
+<br>
+
+| Proyecto | Qué se entrega | Ficha |
+|---|---|---|
+| EduTycoon | Ciclo día/noche, eventos de decisión, regla de compra, autoguardado y CI (Kotlin y libGDX); 37 pruebas unitarias · [PR integrado #13](https://github.com/gabrielhuav/EDU_Tycoon/pull/13) | [Ver](proyectos/JulioCesarCaballero/README.md) |
+
+</details>
 
 ## Repositorios de cursos y portafolios
 

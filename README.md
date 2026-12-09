@@ -23,7 +23,47 @@ Course materials and student portfolio for **Native Mobile Application Developme
 
 ## Semester portfolio
 
-Accepted entries are in [proyectos](proyectos/). The folder layout keeps submissions from different GitHub accounts separate.
+**3 portfolios · 6 projects.** Expand a submission to see its projects. Each project page is in [proyectos](proyectos/), with one folder per GitHub account.
+
+<details>
+<summary><b>Chieloni</b> · Freedom Knight · Ritmo Descontrolado</summary>
+<br>
+
+| Project | What is submitted | Page |
+|---|---|---|
+| Freedom Knight | Story Mode prototype in Godot 4 · [PR #11](https://github.com/gabrielhuav/Freedom-Knight/pull/11) | [Open](proyectos/Chieloni/FreedomKnight/README.md) |
+| Ritmo Descontrolado | Original 2D rhythm game in Godot 4; source code not yet published | [Open](proyectos/Chieloni/RitmoDescontrolado/README.md) |
+
+<a href="https://youtu.be/Wf9zA7XW_Wg"><img src="https://i.ytimg.com/vi/Wf9zA7XW_Wg/mqdefault.jpg" width="200" loading="lazy" alt="Freedom Knight video"></a>
+<a href="https://youtu.be/FkVBnXNqU3s"><img src="https://i.ytimg.com/vi/FkVBnXNqU3s/mqdefault.jpg" width="200" loading="lazy" alt="Ritmo Descontrolado video"></a>
+
+</details>
+
+<details>
+<summary><b>Gera120312</b> · Freedom Knight · POW · Torre Pixel</summary>
+<br>
+
+| Project | What is submitted | Page |
+|---|---|---|
+| Freedom Knight | Story Mode, Shadow Guardian boss and inventory (Godot 4.6.3) · [PR #6](https://github.com/gabrielhuav/Freedom-Knight/pull/6) · [PR #10](https://github.com/gabrielhuav/Freedom-Knight/pull/10) | [Open](proyectos/Gera120312/freedom-knight/README.md) |
+| Politécnico Open World | HUD attack-hint fix (Android/KMP) · [PR #161](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/161) | [Open](proyectos/Gera120312/politecnico-open-world/README.md) |
+| Torre Pixel | Individual Flutter and Flame game, source code included | [Open](proyectos/Gera120312/torre-pixel/README.md) |
+
+<img src="proyectos/Gera120312/freedom-knight/docs/img/historia_08_guardian_sombras.jpg" width="200" loading="lazy" alt="Freedom Knight: Shadow Guardian">
+<img src="proyectos/Gera120312/politecnico-open-world/docs/img/03_despues_espanol.jpg" width="200" loading="lazy" alt="POW: corrected HUD hint">
+<img src="proyectos/Gera120312/torre-pixel/docs/img/01_menu.jpg" width="200" loading="lazy" alt="Torre Pixel: main menu">
+
+</details>
+
+<details>
+<summary><b>JulioCesarCaballero</b> · EduTycoon</summary>
+<br>
+
+| Project | What is submitted | Page |
+|---|---|---|
+| EduTycoon | Day/night cycle, decision events, purchase rule, autosave and CI (Kotlin and libGDX); 37 unit tests · [integrated PR #13](https://github.com/gabrielhuav/EDU_Tycoon/pull/13) | [Open](proyectos/JulioCesarCaballero/README.md) |
+
+</details>
 
 ## Course repositories and student portfolios
 
