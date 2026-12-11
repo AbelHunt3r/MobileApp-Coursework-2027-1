@@ -23,7 +23,7 @@ Course materials and student portfolio for **Native Mobile Application Developme
 
 ## Semester portfolio
 
-**3 portfolios · 6 projects.** Expand a submission to see its projects. Each project page is in [proyectos](proyectos/), with one folder per GitHub account.
+**4 portfolios · 8 projects.** Expand a submission to see its projects. Each project page is in [proyectos](proyectos/), with one folder per GitHub account.
 
 <details>
 <summary><b>Chieloni</b> · Freedom Knight · Ritmo Descontrolado</summary>
@@ -52,6 +52,22 @@ Course materials and student portfolio for **Native Mobile Application Developme
 <img src="proyectos/Gera120312/freedom-knight/docs/img/historia_08_guardian_sombras.jpg" width="200" loading="lazy" alt="Freedom Knight: Shadow Guardian">
 <img src="proyectos/Gera120312/politecnico-open-world/docs/img/03_despues_espanol.jpg" width="200" loading="lazy" alt="POW: corrected HUD hint">
 <img src="proyectos/Gera120312/torre-pixel/docs/img/01_menu.jpg" width="200" loading="lazy" alt="Torre Pixel: main menu">
+
+</details>
+
+<details>
+<summary><b>AbelHunt3r</b> · Five Nights at ESCOM · Politécnico Open World</summary>
+<br>
+
+**Equipo (Five Nights at ESCOM):** <a href="https://github.com/AbelHunt3r">@AbelHunt3r</a> · <a href="https://github.com/xime-ngrn">@xime-ngrn</a> · <a href="https://github.com/jony-cr26">@jony-cr26</a>
+
+| Project | What is submitted | Page |
+|---|---|---|
+| Five Nights at ESCOM | `obj_Intruso` Night 2 enemy · [PR #4](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/4) · Camera battery pickup · [PR #13](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/13) | [Open](proyectos/AbelHunt3r/five-nights-at-escom/README.md) |
+| Politécnico Open World | Accent-insensitive station search fix (Android/KMP), individual · [PR #165](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/165) | [Open](proyectos/AbelHunt3r/politecnico-open-world/README.md) |
+
+<img src="proyectos/AbelHunt3r/five-nights-at-escom/docs/img/02_pila_bateria_camara.png" width="200" loading="lazy" alt="Five Nights at ESCOM: camera battery pickup">
+<img src="proyectos/AbelHunt3r/politecnico-open-world/docs/img/01_busqueda_pantitlan.png" width="200" loading="lazy" alt="Politécnico Open World: accent-insensitive station search">
 
 </details>
 
