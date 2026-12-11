@@ -20,7 +20,7 @@ Agregué dos mecánicas distintas al juego, en dos entregas separadas del semest
 | Elemento | Enlace |
 |---|---|
 | PR #4 (Intruso, Noche 2) | [gabrielhuav/Five-Nights-at-ESCOM#4](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/4), fusionado |
-| Mi parte en el PR #4 | `obj_Intruso` (objeto completo: mecánica de vigilancia por cámara) y el `case 2` en `obj_GOManager` (jumpscare); el resto de la sala N2, guardado y menú fue trabajo de mis compañeros |
+| Mi parte en el PR #4 | `obj_Intruso` (objeto completo: mecánica de vigilancia por cámara) y el `case 2` en `obj_GOManager` (jumpscare) con actualizaciones después efectuadas por Xmena Moreno Noguerón; el resto de la sala N2, guardado y menú fue trabajo de mis compañeros |
 | Equipo del PR #4 | Ximena Moreno Noguerón ([@xime-ngrn](https://github.com/xime-ngrn)) — sala N2 y sistema de cámaras; Jonathan Chávez Romero ([@jony-cr26](https://github.com/jony-cr26)) — guardado y botón "Continuar" |
 | PR #13 (pila de batería) | [gabrielhuav/Five-Nights-at-ESCOM#13](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/13), fusionado (squash) |
 | Rama | `feature/camera-battery-pickup` |
@@ -57,7 +57,7 @@ Archivos principales que agregué: `objects/obj_Intruso/`, el `case 2` dentro de
 
 ### Uso de IA
 
-Usé Claude (Anthropic) como asistente durante la implementación de ambas mecánicas: me ayudó a investigar la arquitectura del proyecto (cómo funciona el sistema de cámaras), a escribir y depurar el código GML, a crear el objeto y sprite nuevos de la pila, y a redactar la documentación. Yo tomé las decisiones de diseño (dificultad, cantidad de batería, qué salas incluir), ejecuté y revisé todas las pruebas en el juego, y realicé yo mismo todos los `commit`/`push` y la apertura de los Pull Requests.
+Usé Claude (Anthropic) como asistente durante la implementación de ambas mecánicas: me ayudó a investigar la arquitectura del proyecto (cómo funciona el sistema de cámaras). Yo tomé las decisiones de diseño (dificultad, cantidad de batería, qué salas incluir), ejecuté y revisé todas las pruebas en el juego, y realicé yo mismo todos los `commit`/`push` y la apertura de los Pull Requests.
 
 ## English
 
@@ -71,7 +71,7 @@ Usé Claude (Anthropic) como asistente durante la implementación de ambas mecá
 
 **Limitations.** Both feed objects can occupy the same on-screen position when visible on the same camera at the same time (accepted visual overlap). A real bug (the pickup never truly expiring) was caught during my teammate's code review, not by me — documented here for an honest account of the QA process.
 
-**AI use.** I used Claude (Anthropic) to help research the existing camera-system architecture, write and debug the GML code, generate the new battery object/sprite, and draft documentation. I made all design decisions myself (difficulty, battery amount, room scope), ran and verified all in-game tests, and personally made every commit/push and opened both pull requests.
+**AI use.** I used Claude (Anthropic) to help research the existing camera-system architecture. I made all design decisions myself (difficulty, battery amount, room scope), ran and verified all in-game tests, and personally made every commit/push and opened both pull requests.
 
 ## Evidencias / Evidence
 
